@@ -1,55 +1,71 @@
 # Hi, I'm Trevor 👋
 
-I'm a Computer Science student at SRH University Berlin, building strong software engineering foundations while developing toward machine learning engineering and quantitative research.
+I'm a Computer Science student at SRH University in Berlin, with a focus on software engineering, backend development and building reliable, maintainable software.
 
-## Current Focus
+My long-term interests include machine learning, quantitative research and financial technology.
 
-- Python and software engineering
-- Data structures and algorithms
-- Git and GitHub workflows
-- Linux, SQL, backend development, testing, and CI/CD
-- Beginning C++
-- Building toward machine learning and quantitative research
+## Technical Stack
 
-## Featured Project
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Frontend | Vue.js, HTML, CSS |
+| Backend | Node.js, Express, REST APIs |
+| Databases | PostgreSQL |
+| Testing | pytest, Vitest, Supertest |
+| Development Tools | Git, GitHub Actions, Docker, Linux |
+| Currently Exploring | C++, Machine Learning |
+
+## Featured Projects
+
+### Clinical Workspace — In Development
+
+A full-stack healthcare management portfolio application using exclusively synthetic data.
+
+- Vue.js and TypeScript frontend
+- Node.js and Express backend
+- PostgreSQL database and schema migrations
+- Docker-based development environment
+- Automated unit and integration testing
+- Continuous integration with GitHub Actions
+- API health and readiness endpoints
+
+**Stack:** TypeScript, Vue.js, Node.js, Express, PostgreSQL, Docker
 
 ### Python E-Commerce System
 
-A Python desktop e-commerce application with both command-line and Tkinter interfaces.
+A desktop e-commerce application with command-line and graphical interfaces, designed with an emphasis on maintainability, security and software architecture.
 
-The project includes:
+- Shared service-layer architecture
+- Secure password hashing using `scrypt`
+- Inventory management and checkout validation
+- 18 automated tests
+- Continuous integration with GitHub Actions
 
-- shared application logic across CLI and GUI
-- `scrypt` password hashing
-- persistent carts and order history
-- stock-aware checkout
-- automated service-layer tests
-- GitHub Actions CI
-- documented architecture and technical decisions
+**Stack:** Python, Tkinter, pytest
 
-[View the project](https://github.com/trevorcodes24/mini-amazon-python)
+[View repository](https://github.com/trevorcodes24/mini-amazon-python)
 
-## Building Toward
+### Algorithm Design & Optimization
 
-I'm particularly interested in the intersection of:
+An academic computational experiment exploring optimization techniques, including simulated annealing and experimental performance analysis.
 
-- Machine Learning Engineering
-- ML-focused Quantitative Research
-- Quantitative Development
-- Software Engineering
+**Stack:** Python, Jupyter Notebook
 
-My current priority is developing the technical and mathematical depth needed for strong software, ML, and quantitative roles.
+[View repository](https://github.com/trevorcodes24/algorithms-problem-17)
 
-## Currently Learning
+## Current Interests
 
-- Data Structures & Algorithms
-- SQL and databases
-- Linux
-- Backend development
-- Docker and CI/CD
-- C++
-- Machine learning foundations
+- Backend and full-stack software engineering
+- Software architecture and infrastructure
+- Algorithm design and mathematical optimization
+- Machine learning engineering
+- Quantitative research and financial computing
+
+## Opportunities
+
+I'm currently open to remote and Berlin-based working-student positions, software engineering internships and open-source collaboration.
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/trevorgatimu/)
+[LinkedIn](https://www.linkedin.com/in/trevorgatimu/)
